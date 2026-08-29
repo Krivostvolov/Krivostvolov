@@ -113,7 +113,7 @@ Ces jeux m’inspirent dans ma façon de réfléchir à l’atmosphère, au game
 <a id="-english-version"></a>
 # 🇬🇧 English version
 
-Hi, I’m Oleksii 👋
+# Hi, I’m Oleksii 👋
 🎓 Computer science student in France  
 🎮 Future desktop application and game developer  
 🛠️ I enjoy building projects from scratch, understanding their internal logic, and improving them step by step.
