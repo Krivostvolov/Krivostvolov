@@ -30,13 +30,13 @@ Application universitaire de gestion de missions, développée en **équipe de 3
 
 Jeu de cartes **en console**, développé en **binôme**, terminé et jouable. Nous avons réparti le développement de manière équilibrée. J’ai également testé les mécaniques du jeu et retravaillé les diagrammes PlantUML.
 
-### 🎓 Cramé mais diplômé · 2026
+### 🎓 [Cramé mais Diplômé](https://github.com/Krivostvolov/Crame-mais-diplome) · 2026
 
-**Godot · GDScript · GanttProject · Camunda Modeler / BPMN**
+**Godot 4.7 · GDScript · GanttProject · Camunda Modeler / BPMN**
 
-Serious game en cours de développement en **équipe de 3**, avec estimation des ressources et planification des tâches à l’aide de GanttProject et de modèles BPMN.
+Jeu sérieux 2D développé en **équipe de 3**. Le joueur place des cartes d’action dans son emploi du temps pour organiser cinq semaines de vie étudiante. Son objectif est d’obtenir son diplôme sans s’épuiser ni dépasser son budget.
 
-J’ai implémenté le **système de personnage** : choix d’une classe initiale d’élève, modification des caractéristiques et déclenchement de bonus ou de malus lorsque certains seuils sont atteints. De nouvelles classes et de nouveaux effets sont prévus.
+J’ai développé le **système de création de personnage**. Le joueur choisit l’un des trois profils étudiants et répartit cinq points entre ses caractéristiques. Les bonus et malus s’affichent en temps réel. J’ai aussi créé le menu principal, intégré les sons et conçu le thème graphique du jeu.
 
 ### 🎮 Prototype FPS / RTS · Depuis 2026
 
@@ -170,13 +170,13 @@ A university mission management application developed in a **team of 3**. I took
 
 A **console-based** card game developed in a **team of 2**, completed and playable. We shared development work equally. I also tested the game mechanics and revised the PlantUML diagrams.
 
-### 🎓 Cramé mais diplômé · 2026
+### 🎓 Cramé mais Diplômé · 2026
 
-**Godot · GDScript · GanttProject · Camunda Modeler / BPMN**
+**Godot 4.7 · GDScript · GanttProject · Camunda Modeler / BPMN**
 
-A serious game being developed in a **team of 3**, including resource estimation and task planning with GanttProject and BPMN models.
+A 2D educational game developed in a **team of 3**. Players place action cards on a weekly timetable to plan five weeks of student life. The goal is to graduate without burning out or going over budget.
 
-I implemented the **character system**: choosing an initial student class, modifying character attributes and applying buffs or debuffs when certain thresholds are reached. More classes and effects are planned.
+I developed the **character creation system**. Players choose one of three student profiles and distribute five points across their attributes. They can see buffs and debuffs change in real time. I also built the main menu, integrated the audio and designed the game’s visual theme.
 
 ### 🎮 FPS / RTS prototype · Since 2026
 
