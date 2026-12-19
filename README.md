@@ -170,7 +170,7 @@ A university mission management application developed in a **team of 3**. I took
 
 A **console-based** card game developed in a **team of 2**, completed and playable. We shared development work equally. I also tested the game mechanics and revised the PlantUML diagrams.
 
-### 🎓 Cramé mais Diplômé · 2026
+### 🎓 [Cramé mais Diplômé](https://github.com/Krivostvolov/Crame-mais-diplome) · 2026
 
 **Godot 4.7 · GDScript · GanttProject · Camunda Modeler / BPMN**
 
